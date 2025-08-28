@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>car rental</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header class="fixed inset-x-0 top-0 z-50 backdrop-blur border-b border-white/10 bg-white/70">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex h-16 items-center justify-between">
+
+                    <!-- Logo -->
+                    <div class="flex items-center gap-3">
+                        <!-- Replace text/logo as needed -->
+                        <div class="h-9 w-9 rounded-xl bg-sky-500 grid place-items-center text-white font-bold">CR
+                        </div>
+                        <span class="text-xl font-semibold tracking-tight">Car Rental</span>
+                    </div>
+
+                    <!-- Navigation menu -->
+                    <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+                        <a href="#" class="hover:text-sky-500">Home</a>
+                        <a href="#" class="hover:text-sky-500">About</a>
+                        <a href="#" class="hover:text-sky-500">Features</a>
+                        <a href="#" class="hover:text-sky-500">Contact</a>
+                    </nav>
+
+                    <!-- Buttons -->
+                    <div class="hidden md:flex items-center gap-3">
+                        <a href="#"
+                            class="px-4 py-2 rounded-md bg-sky-500 text-white font-semibold hover:bg-sky-600">Sign
+                            in</a>
+                        <a href="#" class="text-sm font-semibold text-slate-800 hover:text-sky-500">Sign Up →</a>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <button id="menuBtn"
+                        class="md:hidden inline-flex items-center justify-center rounded-xl p-2 hover:bg-slate-100"
+                        aria-label="Open menu">
+                        <!-- Hamburger Icon -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- landing section -->
+        <section class="landing relative bg-white">
+            <div class="mx-auto max-w-7xl px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-12 items-center min-h-[80vh]">
+
+                    <!-- Left Content -->
+                    <div class="content text-black">
+                        <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+                            Find, book and <br>
+                            rent a car <span class="text-sky-400">Easily</span>
+                        </h1>
+                        <p class="text-gray-600 max-w-lg">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad maiores, distinctio autem ipsam
+                            odit
+                            porro magnam doloremque consequuntur nam nihil numquam ea commodi earum quisquam quod? Magni
+                            illo
+                            inventore assumenda.
+                        </p>
+
+                        <!-- Buttons -->
+                        <div class="mt-10 flex items-center gap-6">
+                            <a href="#"
+                                class="bg-sky-400 text-black py-3 px-8 rounded-3xl font-semibold shadow-md hover:bg-transparent hover:text-sky-500 hover:border hover:border-yellow-400 transition">
+                                Order Now
+                            </a>
+                            <!-- <a href="#" class="text-base font-medium hover:text-yellow-500">
+                                Download App ↓
+                            </a> -->
+                        </div>
+                    </div>
+
+                    <!-- Right Image -->
+                    <div class="flex justify-center md:justify-end">
+                        <img src="./images/nobg.png" alt="Car" class="w-full max-w-md md:max-w-lg">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Search Card -->
+        <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 -mt-10">
+            <div class="rounded-2xl bg-white shadow-soft border border-slate-100 p-4 sm:p-6 lg:p-8">
+                <form class="grid md:grid-cols-2 lg:grid-cols-6 gap-3">
+
+                    <!-- Pick-up location -->
+                    <div class="lg:col-span-2">
+                        <label for="pickup-location" class="text-xs font-medium text-slate-600">Pick-up location</label>
+                        <input id="pickup-location" type="text"
+                            class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-500"
+                            placeholder="City, airport or address" />
+                    </div>
+
+                    <!-- Pick-up date -->
+                    <div>
+                        <label for="pickup-date" class="text-xs font-medium text-slate-600">Pick-up date</label>
+                        <input id="pickup-date" type="date"
+                            class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-500" />
+                    </div>
+
+                    <!-- Pick-up time -->
+                    <div>
+                        <label for="pickup-time" class="text-xs font-medium text-slate-600">Pick-up time</label>
+                        <input id="pickup-time" type="time"
+                            class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-500" />
+                    </div>
+
+                    <!-- Return date -->
+                    <div>
+                        <label for="return-date" class="text-xs font-medium text-slate-600">Return date</label>
+                        <input id="return-date" type="date"
+                            class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-500" />
+                    </div>
+
+                    <!-- Return time -->
+                    <div>
+                        <label for="return-time" class="text-xs font-medium text-slate-600">Return time</label>
+                        <input id="return-time" type="time"
+                            class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-500" />
+                    </div>
+
+                    <!-- Button -->
+                    <div class="lg:col-span-1 flex items-end">
+                        <button type="submit"
+                            class="w-full rounded-xl bg-sky-500 px-4 py-3 font-semibold text-white hover:bg-sky-700 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                            Find cars
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+        </section>
+
+
+        <!-- How it works -->
+        <section id="how" class="py-16 sm:py-20">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto">
+                    <h2 class="text-3xl sm:text-4xl font-bold">Book in 3 easy steps</h2>
+                    <p class="mt-2 text-slate-600">We designed the process to be fast and friendly.</p>
+                </div>
+                <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    <!-- Step 1 -->
+                    <div class="rounded-2xl border border-slate-200 p-6 hover:shadow-soft transition">
+                        <div class="h-10 w-10 rounded-xl bg-sky-100 grid place-items-center text-primary-700 font-bold">
+                            1</div>
+                        <h3 class="mt-4 font-semibold text-lg">Set your trip</h3>
+                        <p class="mt-1 text-sm text-slate-600">Choose dates, times, and where you want the car
+                            delivered.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="rounded-2xl border border-slate-200 p-6 hover:shadow-soft transition">
+                        <div class="h-10 w-10 rounded-xl bg-sky-100 grid place-items-center text-primary-700 font-bold">
+                            2</div>
+                        <h3 class="mt-4 font-semibold text-lg">Pick a car</h3>
+                        <p class="mt-1 text-sm text-slate-600">Compare options from economy to luxury with transparent
+                            pricing.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="rounded-2xl border border-slate-200 p-6 hover:shadow-soft transition">
+                        <div class="h-10 w-10 rounded-xl bg-sky-100 grid place-items-center text-primary-700 font-bold">
+                            3</div>
+                        <h3 class="mt-4 font-semibold text-lg">Drive with confidence</h3>
+                        <p class="mt-1 text-sm text-slate-600">Get insured, meet the host, and enjoy 24/7 support on the
+                            road.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Cars -->
+        <section id="cars" class="py-16 sm:py-20 bg-slate-50">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="flex items-end justify-between gap-4">
+                    <div>
+                        <h2 class="text-3xl sm:text-4xl font-bold">Popular cars near you</h2>
+                        <p class="mt-2 text-slate-600">Handpicked selection with best ratings.</p>
+                    </div>
+                    <a href="#" class="hidden sm:inline-flex items-center gap-2 text-primary-700 hover:underline">View
+                        all
+                    </a>
+                </div>
+
+                <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    <!-- Card -->
+                    <article
+                        class="group rounded-2xl border border-slate-200 bg-white overflow-hidden hover:shadow-soft transition">
+                        <img class="h-48 w-full object-cover" src="./images/bmw_g80_m3_4k_hd_cars-3840x2160.jpg"
+                            alt="Sedan" />
+                        <div class="p-5">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-semibold text-lg">BMW 2022</h3>
+                                <span class="text-sm font-semibold">₹1,999<span
+                                        class="text-slate-500 font-normal">/day</span></span>
+                            </div>
+                            <p class="mt-1 text-sm text-slate-600">Petrol · Automatic · 5 seats</p>
+                            <div class="mt-3 flex items-center justify-between text-sm">
+                                <div class="flex items-center gap-1">
+                                    <span><i class="fa-solid fa-star "
+                                            style="color: gold;"></i></span><span>4.8</span><span
+                                        class="text-slate-500">(120)</span>
+                                </div>
+                                <button
+                                    class="rounded-lg px-3 py-2 bg-primary-50 text-primary-700 hover:bg-primary-100">Book</button>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Card -->
+                    <article
+                        class="group rounded-2xl border border-slate-200 bg-white overflow-hidden hover:shadow-soft transition">
+                        <img class="h-48 w-full object-cover" src="./images/Porsche-911-992-TurboS.jpg" alt="SUV" />
+                        <div class="p-5">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-semibold text-lg">Porsche 911 2023</h3>
+                                <span class="text-sm font-semibold">₹2,799<span
+                                        class="text-slate-500 font-normal">/day</span></span>
+                            </div>
+                            <p class="mt-1 text-sm text-slate-600">Petrol · Manual · 4 seats</p>
+                            <div class="mt-3 flex items-center justify-between text-sm">
+                                <div class="flex items-center gap-1">
+                                    <span><i class="fa-solid fa-star "
+                                            style="color: gold;"></i></span><span>4.7</span><span
+                                        class="text-slate-500">(86)</span>
+                                </div>
+                                <button
+                                    class="rounded-lg px-3 py-2 bg-primary-50 text-primary-700 hover:bg-primary-100">Book</button>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Card -->
+                    <article
+                        class="group rounded-2xl border border-slate-200 bg-white overflow-hidden hover:shadow-soft transition">
+                        <img class="h-48 w-full object-cover" src="./images/Audi_R8_131dc8710b.png" alt="Hatchback" />
+                        <div class="p-5">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-semibold text-lg">Audi R8 2025</h3>
+                                <span class="text-sm font-semibold">₹1,599<span
+                                        class="text-slate-500 font-normal">/day</span></span>
+                            </div>
+                            <p class="mt-1 text-sm text-slate-600">Petrol · Automatic · 2 seats</p>
+                            <div class="mt-3 flex items-center justify-between text-sm">
+                                <div class="flex items-center gap-1">
+                                    <span><i class="fa-solid fa-star "
+                                            style="color: gold;"></i></span><span>4.6</span><span
+                                        class="text-slate-500">(64)</span>
+                                </div>
+                                <button
+                                    class="rounded-lg px-3 py-2 bg-primary-50 text-primary-700 hover:bg-primary-100">Book</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why choose us -->
+        <section id="why" class="py-16 sm:py-20">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <h2 class="text-3xl sm:text-4xl font-bold">Why drivers love RentCar</h2>
+                        <p class="mt-3 text-slate-600">We obsess over every detail so your trip is smooth from start to
+                            finish.</p>
+                        <div class="mt-6 space-y-4">
+                            <div class="flex gap-4">
+                                <div class="h-10 w-10 shrink-0 rounded-xl  grid place-items-center"><i
+                                        class="fa-solid fa-car-side"></i></div>
+                                <div>
+                                    <h3 class="font-semibold">Wide variety</h3>
+                                    <p class="text-sm text-slate-600">From compact city cars to SUVs and premium
+                                        vehicles.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="h-10 w-10 shrink-0 rounded-xl grid place-items-center"><i
+                                        class="fa-solid fa-shield"></i></div>
+                                <div>
+                                    <h3 class="font-semibold">Full insurance</h3>
+                                    <p class="text-sm text-slate-600">Drive worry-free with comprehensive coverage.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="h-10 w-10 shrink-0 rounded-xl  grid place-items-center"><i
+                                        class="fa-solid fa-headset"></i></div>
+                                <div>
+                                    <h3 class="font-semibold">24/7 support</h3>
+                                    <p class="text-sm text-slate-600">Reserve in minutes with transparent pricing.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -inset-4 -z-10 rounded-3xl bg-primary-50 blur-lg"></div>
+                        <img class="w-full rounded-3xl shadow-soft object-cover aspect-[4/3]"
+                            src="./images/4dSoT7YrZ2-2.7TsW-N7Oi.jpg" alt="Car interior" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section id="reviews" class="py-16 sm:py-20 bg-slate-50">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto">
+                    <h2 class="text-3xl sm:text-4xl font-bold">Trusted by 50k+ happy travelers</h2>
+                    <p class="mt-2 text-slate-600">Real reviews from real trips.</p>
+                </div>
+                <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    <!-- Review card -->
+                    <figure class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+                        <figcaption class="flex items-center gap-3">
+                            <img class="h-10 w-10 rounded-full object-cover" src="./images/iron-man-6480952_640.jpg"
+                                alt="User" />
+                            <div>
+                                <div class="font-semibold">Iron man</div>
+                                <div class="text-xs text-slate-500">Bengaluru</div>
+                            </div>
+                            <div class="ml-auto text-sm"><i class="fa-solid fa-star " style="color: gold;"></i> 5.0
+                            </div>
+                        </figcaption>
+                        <blockquote class="mt-3 text-sm text-slate-700">Seamless experience and super clean car. Host
+                            delivered right to my hotel!</blockquote>
+                    </figure>
+                    <figure class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+                        <figcaption class="flex items-center gap-3">
+                            <img class="h-10 w-10 rounded-full object-cover"
+                                src="./images/captain-america-6789190_640.webp" alt="User" />
+                            <div>
+                                <div class="font-semibold">Captain America</div>
+                                <div class="text-xs text-slate-500">Kochi</div>
+                            </div>
+                            <div class="ml-auto text-sm"><i class="fa-solid fa-star " style="color: gold;"></i> 4.8
+                            </div>
+                        </figcaption>
+                        <blockquote class="mt-3 text-sm text-slate-700">Easy booking and great rates. Will use again for
+                            my next weekend trip.</blockquote>
+                    </figure>
+                    <figure class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+                        <figcaption class="flex items-center gap-3">
+                            <img class="h-10 w-10 rounded-full object-cover"
+                                src="./images/tom_holland_spiderman_brand_new_day_1754143142125_1754143142290_1754153980137.webp"
+                                alt="User" />
+                            <div>
+                                <div class="font-semibold">Spiderman</div>
+                                <div class="text-xs text-slate-500">Mumbai</div>
+                            </div>
+                            <div class="ml-auto text-sm"><i class="fa-solid fa-star " style="color: gold;"></i> 4.9
+                            </div>
+                        </figcaption>
+                        <blockquote class="mt-3 text-sm text-slate-700">Loved the selection. Found exactly the SUV we
+                            needed for the family.</blockquote>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="py-16 sm:py-20">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="rounded-3xl bg-sky-500 p-8 sm:p-12 text-black flex flex-col lg:flex-row items-center gap-8">
+                    <div class="flex-1">
+                        <h2 class="text-3xl sm:text-4xl font-bold">Ready to roll?</h2>
+                        <p class="mt-2 text-black/80">Book your next ride in minutes and explore more.</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <a href="#"
+                            class="rounded-xl bg-white text-sky-700 px-5 py-3 font-semibold hover:bg-slate-100">Get
+                            started</a>
+                        <a href="#"
+                            class="rounded-xl border border-white/30 px-5 py-3 font-semibold hover:bg-white/10">Learn
+                            more</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="border-t border-slate-200">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+                <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+                    <div>
+                        <div class="flex items-center gap-3">
+                            <div class="h-9 w-9 rounded-xl bg-primary-600 grid place-items-center text-white font-bold">
+                                RC</div>
+                            <span class="text-lg font-semibold">RentCar</span>
+                        </div>
+                        <p class="mt-3 text-sm text-slate-600">Premium car rentals with transparent pricing and 24/7
+                            support.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Company</h4>
+                        <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                            <li><a href="#" class="hover:text-primary-700">About</a></li>
+                            <li><a href="#" class="hover:text-primary-700">Careers</a></li>
+                            <li><a href="#" class="hover:text-primary-700">Press</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Support</h4>
+                        <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                            <li><a href="#" class="hover:text-primary-700">Help center</a></li>
+                            <li><a href="#" class="hover:text-primary-700">Cancellation options</a></li>
+                            <li><a href="#" class="hover:text-primary-700">Safety information</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Legal</h4>
+                        <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                            <li><a href="#" class="hover:text-primary-700">Terms</a></li>
+                            <li><a href="#" class="hover:text-primary-700">Privacy</a></li>
+                            <li><a href="#" class="hover:text-primary-700">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+                    <p>© <span id="year"></span> RentCar. All rights reserved.</p>
+                    <div class="flex gap-4">
+                        <a href="#" aria-label="Twitter" class="hover:text-primary-700">Twitter</a>
+                        <a href="#" aria-label="Instagram" class="hover:text-primary-700">Instagram</a>
+                        <a href="#" aria-label="Facebook" class="hover:text-primary-700">Facebook</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+
+    </div>
+</body>
+
+</html>
